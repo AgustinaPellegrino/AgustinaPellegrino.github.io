@@ -1,0 +1,41 @@
+body{
+    background-color: beige ;
+    font-size: 20px;
+    font-family: Arial;
+}
+
+.comienzo{
+    text-align: center;
+    color: rgb(179, 142, 212);
+    font-size: 15px;
+}
+
+#introduccion{
+    color: rgb(141, 56, 221);
+    text-align: center;
+}
+
+
+#titulo{
+    color: rgb(56, 10, 99);
+    font-size: 50px;
+}
+
+.parrafos-principales{
+    color: rgb(179, 142, 212)
+}
+
+.subtitulos{
+    color: rgb(110, 33, 182);
+}
+
+img {
+    max-width: 100%;
+    height: auto;
+    display: block;
+    margin: 10px auto;
+}
+
+img:hover {
+    transform: scale(1.1);
+}
